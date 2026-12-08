@@ -10,7 +10,7 @@
 - Online and SMS report delivery to patients.
 - Doctor and outsource lab commissions, and separate prices for third-party labs.
 - Unlimited collecting centres and unlimited staff accounts.
-- Web-based: runs on a normal computer or a phone. Analyzer connection is available.
+- Web-based: runs on a normal computer or a phone. Any supported analyzer can be connected on request.
 
 ## Pricing
 - Starting price: Rs. 4,200 per month (LKR).
@@ -19,6 +19,12 @@
 ## Proof
 - 52+ private labs across Sri Lanka, 1M+ reports issued.
 - Towns served include Nugegoda, Kadawatha, Gampaha, Avissawella, Katunayake, Nittambuwa, Mirigama, Horana, Kalutara, Rambukkana, Mawanella, Ratnapura, Pelmadulla, Embilipitiya, Ambanpola, Ehetuwewa, Nuwara Eliya, Rikillagaskada, Kekanadura, Puhulwella, Akuressa, Hakmana, Dickwella, Hambantota, Angunakolapelessa, Wellawaya, Thanamalwila, Ampara, Uhana, Pottuvil, Kattankudy, Walachchena, Muttur, Sripura, Polonnaruwa, Medirigiriya and Medawachchiya.
+
+## Pages
+- Lab management system (LIS) for medical labs in Sri Lanka: https://healthpassport.lk/lab-management-system/
+- Lab billing software: https://healthpassport.lk/lab-billing-software/
+- Lab report software: https://healthpassport.lk/lab-report-software/
+- Lab management system price in Sri Lanka: https://healthpassport.lk/lab-software-price/
 
 ## Getting started
 - Setup takes 2 to 3 days. Labs can try a demo first.

@@ -66,7 +66,7 @@ const pins = [
   [215,327,'Medawachchiya']
 ];
 const map = document.querySelector('[data-pins]');
-pins.forEach(([x, y, town], i) => {
+if (map) pins.forEach(([x, y, town], i) => {
   const pin = document.createElement('span');
   pin.className = 'pin';
   pin.title = town;
@@ -75,8 +75,8 @@ pins.forEach(([x, y, town], i) => {
 });
 
 // A second copy of the client list makes the marquee loop without a gap.
-if (!calm) {
-  const list = document.querySelector('.marquee-list');
+const list = document.querySelector('.marquee-list');
+if (!calm && list) {
   const copy = list.cloneNode(true);
   copy.setAttribute('aria-hidden', 'true');
   copy.querySelectorAll('img').forEach((img) => { img.alt = ''; });
@@ -95,8 +95,8 @@ onScroll();
 
 // Demo form: emailed to healthpassportlk@gmail.com through FormSubmit, without leaving the page.
 const demoForm = document.querySelector('[data-demo-form]');
-const formStatus = demoForm.querySelector('[data-form-status]');
-demoForm.addEventListener('submit', async (event) => {
+const formStatus = demoForm?.querySelector('[data-form-status]');
+demoForm?.addEventListener('submit', async (event) => {
   event.preventDefault();
   const button = demoForm.querySelector('button');
   button.disabled = true;
@@ -120,3 +120,28 @@ demoForm.addEventListener('submit', async (event) => {
     button.disabled = false;
   }
 });
+
+// Header menu: the Features dropdown (hover or tap) and the full menu on tablets and phones.
+const header = document.querySelector('.top');
+const burger = header?.querySelector('.burger');
+const dropdown = header?.querySelector('.has-menu');
+const dropButton = dropdown?.querySelector('.menu-toggle');
+const closeMenus = () => {
+  header?.classList.remove('open');
+  burger?.setAttribute('aria-expanded', 'false');
+  burger?.setAttribute('aria-label', 'Open menu');
+  dropdown?.classList.remove('show');
+  dropButton?.setAttribute('aria-expanded', 'false');
+};
+burger?.addEventListener('click', () => {
+  const open = header.classList.toggle('open');
+  burger.setAttribute('aria-expanded', String(open));
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+});
+dropButton?.addEventListener('click', () => {
+  const open = dropdown.classList.toggle('show');
+  dropButton.setAttribute('aria-expanded', String(open));
+});
+header?.querySelectorAll('.site-nav a').forEach((link) => link.addEventListener('click', closeMenus));
+document.addEventListener('click', (event) => { if (header && !header.contains(event.target)) closeMenus(); });
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenus(); });
