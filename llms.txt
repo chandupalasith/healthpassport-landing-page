@@ -1,6 +1,6 @@
 # Health Passport
 
-> Health Passport is a laboratory management system (LIS) and lab report software for private medical laboratories in Sri Lanka. It is made by New Grace Medical (Pvt) Ltd, a software company in Galle, Sri Lanka, and is used by 52+ labs across the country.
+> Health Passport is a laboratory management system (LIS) and lab report software for private medical laboratories in Sri Lanka. It is made by Imigap (Pvt) Ltd, a software company in Galle, Sri Lanka, and is used by 52+ labs across the country.
 
 ## What it does
 - Billing: bill patients and issue receipts.
@@ -34,4 +34,4 @@
 - Facebook: https://facebook.com/healthpassport.lis
 
 ## Company
-- New Grace Medical (Pvt) Ltd, Galle, Sri Lanka
+- Imigap (Pvt) Ltd, Galle, Sri Lanka: https://imigap.com/

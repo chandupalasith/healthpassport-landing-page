@@ -387,7 +387,6 @@ footer { position: relative; background: var(--ink) var(--hex); color: #fff; }
 .crumbs a:hover { text-decoration: underline; }
 .page-hero h1 { font-family: var(--head); font-weight: 700; font-size: 52px; line-height: 1.12; max-width: 860px; margin-bottom: 22px; }
 .page-hero .lead { font-size: 20px; max-width: 760px; margin-bottom: 30px; }
-.byline { font-size: 15px; color: var(--muted); margin-top: 26px; }
 .page-hero .actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 .btn-ghost { display: inline-block; padding: 16px 28px; border-radius: 50px; border: 2px solid var(--blue); color: var(--blue-deep); font-weight: 700; text-decoration: none; transition: background .2s, color .2s; }
 .btn-ghost:hover { background: var(--blue); color: #fff; }
